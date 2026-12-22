@@ -21,11 +21,8 @@ https://anaemia-risk-api.onrender.com/docs
 
 The free Render plan sleeps after 15 minutes without use, so the first request can take up to a minute.
 
-## 4. YouTube demo
 
-PASTE_YOUR_YOUTUBE_LINK_HERE
-
-## 5. Run the mobile app
+## 4. Run the mobile app
 
 The app runs on an Android emulator or an Android phone (not as a web app).
 
